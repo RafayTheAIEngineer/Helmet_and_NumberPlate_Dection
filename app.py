@@ -428,7 +428,7 @@ with st.sidebar:
     st.markdown("**Model**")
     model_path = st.text_input(
         "Model weights path",
-        value="best.pt",
+        value="runs/detect/train/weights/best.pt",
         label_visibility="collapsed",
     )
     st.caption("Path to your trained YOLO weights (.pt file).")
