@@ -1,0 +1,30 @@
+# Heavy folders & local evidence
+dataset_ready/
+Violations_Evidence/
+
+# Model weights: baqi sab .pt ignore (yolov8n.pt, last.pt waghera)
+*.pt
+
+# runs/ mein sab kuch ignore, SIRF best.pt push ho
+runs/*
+!runs/detect/
+runs/detect/*
+!runs/detect/train/
+runs/detect/train/*
+!runs/detect/train/weights/
+runs/detect/train/weights/*
+!runs/detect/train/weights/best.pt
+
+# Streamlit secrets (config.toml push hoga)
+.streamlit/secrets.toml
+
+# Local virtual environments & env files
+.venv/
+venv/
+.env
+
+# IDE, macOS & Python cache files
+.vscode/
+.DS_Store
+__pycache__/
+*.py[cod]

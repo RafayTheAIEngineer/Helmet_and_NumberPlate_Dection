@@ -1,0 +1,3 @@
+printf "libgl1\nlibglib2.0-0\n" > packages.txt
+git add packages.txt
+cat requirements.txt
